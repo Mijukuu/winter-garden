@@ -1,3 +1,17 @@
-# A Heart in Winter
+<div align="center">
 
-Some worlds are made for only one soul.
+# ❄️ A Heart in Winter
+
+*Some worlds are made for only one soul.*
+
+<br>
+
+[![Play Game](https://img.shields.io/badge/▶_ENTER_THE_GARDEN-17233C?style=for-the-badge&labelColor=17233C&color=17233C)](https://mijukuu.github.io/winter-garden/)
+
+<br>
+
+✦ ─────────────────── ✦
+
+*Created using Phaser 3, TypeScript, Canvas, and Vite*
+
+</div>
