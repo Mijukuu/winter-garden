@@ -12,6 +12,6 @@
 
 ✦ ─────────────────── ✦
 
-*A handcrafted 2D fantasy roguelite built with TypeScript and Phaser.*
+*To be seen*
 
 </div>
