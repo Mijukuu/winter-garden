@@ -12,6 +12,6 @@
 
 ✦ ─────────────────── ✦
 
-*Created using Phaser 3, TypeScript, Canvas, and Vite*
+*A handcrafted 2D fantasy roguelite built with TypeScript and Phaser.*
 
 </div>
