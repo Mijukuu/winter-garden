@@ -13,9 +13,13 @@
 ✦ ─────────────────── ✦
 
 ✧ Dyḗws · Mḗh₁n̥s · Yóh₁r̥ ✧
+
 Widḱm̥tós penkʷtós dyḗws,
+
 dwóh₁deḱm̥tós mḗh₁n̥s,
+
 yóh₁r̥ dwóh₁ ǵʰésloh₁,
+
 wídḱm̥ti swéḱs.
 
 </div>
